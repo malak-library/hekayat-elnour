@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malak-library.github.io/hekayat-elnour/sitemap.xml
